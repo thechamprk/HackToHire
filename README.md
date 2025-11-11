@@ -41,7 +41,7 @@ MindCare is a client-side application that can be run directly from a local file
 1.  **Clone the Repository:**
 
     ```bash
-    git clone https://github.com/your-username/mindcare.git
+    git clone https://github.com/thechamprk/mindcare.git
     cd mindcare
     ```
 
@@ -107,14 +107,6 @@ Contributions are highly welcome\! If you have suggestions for features, bug fix
 3.  Commit your changes (`git commit -m 'Add some AmazingFeature'`).
 4.  Push to the branch (`git push origin feature/AmazingFeature`).
 5.  Open a Pull Request.
-
-Please ensure you update the `README.md` and any relevant documentation for significant changes.
-
-## 💡 Future Improvements
-
-  * Integrate **additional language support** for broader global accessibility.
-  * Add **audio or voice-based interaction** for users who prefer speaking over typing.
-  * **Enhance the sentiment analysis model** for finer-grained emotional accuracy and context.
 
 -----
 
